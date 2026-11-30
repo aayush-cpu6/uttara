@@ -1,0 +1,2 @@
+import SectionLabel from './SectionLabel';
+export default function IntroSection(){return <section className="ref-intro intro" id="stories"><div className="ref-intro-image"><img src="/images/wedding_14.webp" alt="Bride portrait"/></div><div className="ref-intro-copy"><SectionLabel>02 / THE IDEA</SectionLabel><h2>Not just how it <i>looked.</i><br/>How it <i>felt.</i></h2><p>We photograph the in-between — the hands, glances, rituals and quiet seconds that make a wedding yours.</p></div></section>}

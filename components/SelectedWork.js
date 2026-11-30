@@ -1,0 +1,3 @@
+import SectionLabel from './SectionLabel';
+import {photos} from '@/data/photos';
+export default function SelectedWork(){const captions=['THE QUIET BEFORE','DETAIL / 02','THE TWO OF US','RITUAL','AFTER THE VOWS','IN BETWEEN','PORTRAIT / 01','THE CELEBRATION','STAY A LITTLE LONGER'];return <section className="ref-collage archive-grid" id="work"><div className="ref-collage-head"><SectionLabel>04 / SELECTED WORK</SectionLabel><div><h2>Made of <i>moments.</i></h2></div></div><div className="collage-grid">{photos.slice(9,18).map((p,i)=><figure className={`cg-${i+1}`} key={p.id}><button onClick={()=>window.dispatchEvent(new CustomEvent('uttara:photo',{detail:p.id}))}><img src={p.src} alt={p.alt}/></button><figcaption>{captions[i]}</figcaption></figure>)}</div></section>}

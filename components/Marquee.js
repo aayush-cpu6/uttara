@@ -1,0 +1,1 @@
+export default function Marquee(){const items=['WEDDINGS','PORTRAITS','PRE-WEDDINGS','FILMS','PHOTOGRAPHS','STORIES'];return <div className="moving-strip" aria-hidden="true"><div className="moving-strip-track">{[...items,...items].map((x,i)=><span key={i}>{x}{i%2===0&&<b>✦</b>}</span>)}</div></div>}

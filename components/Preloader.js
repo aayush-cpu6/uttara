@@ -1,0 +1,3 @@
+'use client';
+import {useEffect,useState} from 'react';
+export default function Preloader(){const [show,setShow]=useState(true);useEffect(()=>{const t=setTimeout(()=>setShow(false),900);return()=>clearTimeout(t)},[]);if(!show)return null;return <div className="camera-preloader-v2"><div className="cp-frame"><div className="cp-top"><span>UK / 001</span><span>ISO 200</span><span>EST. 2015</span></div><div className="cp-center"><div className="cp-focus"><i/><i/><i/><i/></div><div className="cp-meter">|||||||</div></div><div className="cp-title">HOLD STILL<small>FRAMING A STORY</small></div><div className="cp-bottom"><span>1/125</span><span>F1.4</span><span>READY</span></div></div></div>}

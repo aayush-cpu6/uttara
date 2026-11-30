@@ -1,0 +1,3 @@
+'use client';
+import {useEffect,useState} from 'react';
+export default function FilmLightbox(){const [film,setFilm]=useState(null);useEffect(()=>{const fn=e=>setFilm(e.detail);window.addEventListener('uttara:film',fn);return()=>window.removeEventListener('uttara:film',fn)},[]);if(!film)return null;return <section className="film-lightbox is-open" aria-modal="true"><button className="film-close" onClick={()=>setFilm(null)} aria-label="Close film">×</button><div className="film-viewer"><video src={film.video} poster={film.poster} controls autoPlay playsInline/><div className="film-lightbox-title">{film.title}</div></div></section>}

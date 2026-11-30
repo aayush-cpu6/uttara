@@ -1,0 +1,2 @@
+import SectionLabel from './SectionLabel';
+export default function StatementSection(){return <section className="ref-statement about"><SectionLabel>05 / THE PHOTOGRAPHER</SectionLabel><div><h2>For the moments<br/>you'll remember<br/><i>without trying.</i></h2><p>Uttara Karnataka Photography documents weddings and portraits with a quiet, cinematic eye. Based in Karnataka · Available for stories across India.</p></div></section>}
