@@ -1,0 +1,82 @@
+.film-info p{margin-top:12px}
+.film-info b{border-bottom:1px solid currentColor;padding-bottom:7px;font-weight:400}
+.film-card:hover .film-media img{transform:scale(1.02)!important}
+.film-card:nth-child(2),.film-card:nth-child(3){border-top:1px solid var(--line)!important}
+
+/* Remove the dead band after the process and keep section rhythm consistent */
+.process{padding-block:clamp(4rem,10vw,9rem)}
+.services{padding-block:clamp(4rem,10vw,9rem)}
+.process-list{margin-bottom:0}
+.process-body{margin-bottom:0}
+.availability{padding-block:clamp(4rem,10vw,9rem)!important;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:clamp(2rem,6vw,7rem)!important;align-items:center!important}
+.availability-heading{display:grid;gap:2rem}
+.availability-heading h2{margin:0}
+.availability-photo{width:100%;height:min(34vw,520px);min-height:280px;overflow:hidden}
+.availability-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.availability-copy{max-width:460px}
+.availability-copy p{margin:0!important;font-size:18px!important;line-height:1.65!important;color:#4f4b45!important}
+.availability-copy a{margin-top:28px}
+
+/* Hero photos move up/right without changing headline or palette */
+@media(min-width:801px){
+  .hero-photo-a{left:7%;top:2%}
+  .hero-photo-b{left:39%;top:12%}
+  .hero-photo-c{left:67%;top:1%}
+}
+@media(max-width:800px){
+  .chapter-grid-weddings,.chapter-grid-portraits,.chapter-grid-pre-wedding{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chapter-grid{gap:2.2rem 14px!important}
+  .chapter-label{top:72px;padding-bottom:16px;margin-bottom:22px}
+  .film-card{grid-template-columns:1fr!important}
+  .film-media{aspect-ratio:4/3!important}
+  .film-info{grid-template-columns:32px 1fr auto;padding:24px 0!important}
+  .film-info h3{font-size:9vw!important}
+  .availability{grid-template-columns:1fr!important;padding-block:clamp(4rem,10vw,9rem)!important}
+  .availability-photo{height:58vw;min-height:0}
+  .availability-copy{max-width:none}
+}
+@media(max-width:520px){
+  .chapter-grid-weddings,.chapter-grid-portraits,.chapter-grid-pre-wedding{grid-template-columns:1fr 1fr}
+  .gallery-item span{font-size:12px!important}
+}
+
+/* GSAP motion-ready headline masks */
+.hero-line-mask{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+.hero-line-mask>span{display:inline-block;will-change:transform,opacity}
+@media(prefers-reduced-motion:reduce){.hero-line-mask{overflow:visible}.hero-line-mask>span{transform:none!important;opacity:1!important}}
+
+/* CONSISTENCY PASS */
+:root{--headline:var(--font-headline),"Playfair Display",serif}
+.hero h1,.manifesto h2,.gallery-head h2,.chapter-label strong,.interlude h2,.films h2,.film-info h3,.process-intro h2,.service-list h3,.availability h2,.closing h2,.big{font-family:var(--font-display)!important}
+
+/* Every gallery tile is a single clean photograph — no mats, cards or collage offsets. */
+.gallery-item{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+.gallery-item img{display:block;width:100%;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;border:0!important;box-shadow:none!important}
+.gallery-item span{background:transparent!important}
+
+/* Balanced chapter grids: no orphan portrait row. */
+.chapter-grid-weddings{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.chapter-grid-portraits{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.chapter-grid-pre-wedding{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.chapter-grid-weddings .gallery-item,
+.chapter-grid-portraits .gallery-item,
+.chapter-grid-pre-wedding .gallery-item{grid-column:auto!important;margin:0!important}
+.chapter-grid-weddings .gallery-item:nth-child(n),
+.chapter-grid-portraits .gallery-item:nth-child(n),
+.chapter-grid-pre-wedding .gallery-item:nth-child(n){max-width:none!important}
+
+/* What we do: tighter left rail, comfortable rows, non-colliding CTA column. */
+.services{grid-template-columns:minmax(90px,180px) minmax(0,1fr)!important;gap:clamp(2rem,4vw,4rem)!important}
+.service-list>div{grid-template-columns:44px minmax(160px,1fr) minmax(260px,1fr) max-content!important;gap:24px!important;padding:32px 0!important;align-items:center}
+.service-list p{font-size:17px!important;line-height:1.6!important;max-width:34ch}
+.service-list a{white-space:nowrap;justify-self:end;text-align:right!important}
+@media(max-width:800px){
+  .chapter-grid-weddings,.chapter-grid-portraits,.chapter-grid-pre-wedding{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .services{grid-template-columns:1fr!important;gap:32px!important}
+  .service-list>div{grid-template-columns:34px minmax(0,1fr)!important;gap:14px!important;padding:32px 0!important}
+  .service-list p,.service-list a{grid-column:2!important}
+  .service-list a{justify-self:start!important;text-align:left!important}
+}
+
+/* STEP 1 — UKP structural redesign */
+:root{--ukp-paper:#eee9df;--ukp-ink:#171715;--ukp-muted:#5f5b54;--ukp-accent:#6d2635;--ukp-line:rgba(23,23,21,.16)}

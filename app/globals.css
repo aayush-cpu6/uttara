@@ -1,7 +1,10 @@
-@import '../styles/tokens.css';
-@import '../styles/layout.css';
-@import '../styles/archive.css';
-@import '../styles/films.css';
-@import '../styles/contact.css';
-
-@import '../styles/responsive.css';
+@import '../styles/upload-css/01.css';
+@import '../styles/upload-css/02.css';
+@import '../styles/upload-css/03.css';
+@import '../styles/upload-css/04.css';
+@import '../styles/upload-css/05.css';
+@import '../styles/upload-css/06.css';
+@import '../styles/upload-css/07.css';
+@import '../styles/upload-css/08.css';
+@import '../styles/upload-css/09.css';
+@import '../styles/upload-css/10.css';
