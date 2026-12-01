@@ -1,28 +1,8 @@
-# Uttara — Photography Portfolio
+# Uttara Karnataka Photography — interactive portfolio
 
-A mobile-first Next.js photography portfolio rebuilt from the supplied Uttara project.
+Vercel-ready Next.js portfolio for Uttara Karnataka Photography.
 
-## Structure
-- `app/` — Next.js routes and global styling
-- `components/` — reusable navigation, archive, films, lightboxes, contact and motion UI
-- `data/` — photo, film and site content
-- `lib/` — small validation and formatting helpers
-- `styles/` — modular CSS layers
-- `public/images/` — the 30 supplied wedding photographs
+The homepage includes three live film treatments using the supplied video URLs, a 30-frame wedding archive, staggered image reveals, the Maski studio section, and the closing availability visual using `wedding_22.webp`.
 
-## Features
-- 30-photo interactive archive
-- Photo lightbox with keyboard navigation
-- Three remote film videos with poster fallbacks
-- Film lightbox/player
-- Mobile navigation
-- Preloader and reveal motion
-- Marquee strip
-- Contact/enquiry form posting to `/api/enquiry`
-- Responsive editorial layout inspired by the supplied references
-
-## Run
-```bash
-npm install
-npm run dev
-```
+### Studio section
+The homepage includes a dedicated Maski studio section using `public/images/office.webp` and the supplied address: XM44+6GR, Maski, Karnataka 584124, India.
