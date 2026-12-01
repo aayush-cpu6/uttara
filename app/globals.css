@@ -28,7 +28,6 @@ body{font-family:'DM Sans',Arial,sans-serif}
 .contact-link{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
 .film{background-color:#24251f}
 
-.film-title,.film-no
 @media(max-width:800px){
   .nav{mix-blend-mode:difference}
   .hero-copy{z-index:40}
