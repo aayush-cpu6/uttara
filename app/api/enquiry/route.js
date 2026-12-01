@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { validateEnquiry } from '@/lib/validation';
+import { validateEnquiry } from '../../../lib/validation';
 export async function POST(request){
   try {
     const body = await request.json();
